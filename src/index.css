@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ed8913;
+  --color-background-light: #f8f7f6;
+  --color-background-dark: #221a10;
+  --font-display: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-display text-slate-900 dark:text-slate-100 bg-background-light dark:bg-background-dark;
+  }
+  
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
